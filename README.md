@@ -2,9 +2,9 @@
   <img src="https://skillicons.dev/icons?i=rust,c,zig,linux,arch,neovim,vim,emacs,bash,python,html,css,git,github&theme=dark" />
 </p>
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG-PR&layout=donut&theme=dark&hide_border=true" /> </p>
+<!--<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG-PR&layout=donut&theme=dark&hide_border=true" /> </p> -->
 
-MY PR ACCOUNT | حساب طلبات الدمج
+##MY PR ACCOUNT | حساب طلبات الدمج
 
 # عربي | there is english after the arabic
 
