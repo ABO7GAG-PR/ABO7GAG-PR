@@ -128,4 +128,4 @@ This applies to projects that are not designed for beginners. You'll generally f
 
 ### This was the cool guy, Abo Hgag, from Cairo, 2026.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ABO7GAG-PR&theme=vue-dark)](https://git.io/streak-stats)
